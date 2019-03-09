@@ -1,1 +1,0 @@
-This project uses [GitFlow](https://nvie.com/posts/a-successful-git-branching-model/) git branching model.
