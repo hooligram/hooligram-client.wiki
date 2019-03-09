@@ -1,7 +1,5 @@
-Welcome to the Hooligram Client wiki!
+## Console log convention
 
-## Contents
-
-- [Home](https://github.com/hooligram/hooligram-client/wiki)
-- [Git](https://github.com/hooligram/hooligram-client/wiki/Git)
-- [Tools](https://github.com/hooligram/hooligram-client/wiki/Tools)
+1. Place pure string log before dynamic ones
+2. Prepend log with `__XXX__` where `XXX` is the log type
+3. Always use `console.log` for logging
