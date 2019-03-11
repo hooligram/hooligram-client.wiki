@@ -1,3 +1,34 @@
+## Store shape
+
+```
+app: {
+  isSignedIn: <bool>,
+  isStartupDone: <bool>,
+  isWebsocketOnline: <bool>
+},
+authorization: {
+  country_code: <string>
+  phone_number: <string>,
+  token: <string>
+},
+messages: {
+  allIds: [<string>, ...],
+  byId: {
+    <string>: {
+      message: <string>,
+      sender: {
+        country_code: <string>,
+        phone_number: <string>
+      }
+    },
+    ...
+  }
+},
+profile: {
+  userName: <string>
+}
+```
+
 ## Middleware rules
 
 1. It shouldn't mutate any action
